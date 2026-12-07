@@ -1,6 +1,6 @@
 # Varve Dataset Status
 
-*Last updated: 2026-12-06 18:06 UTC*
+*Last updated: 2026-12-07 00:15 UTC*
 
 ## Summary
 
@@ -28,6 +28,7 @@
 
 | Started | Outcome |
 |---------|---------|
+| 2026-12-07 00:15 UTC | detector error ✗ |
 | 2026-12-06 12:07 UTC | unchanged |
 | 2026-12-06 00:15 UTC | unchanged |
 | 2026-12-05 12:07 UTC | unchanged |
@@ -37,7 +38,6 @@
 | 2026-12-03 12:11 UTC | unchanged |
 | 2026-12-03 00:20 UTC | unchanged |
 | 2026-12-02 12:11 UTC | unchanged |
-| 2026-12-02 00:17 UTC | unchanged |
 
 **Archived Copies**
 
