@@ -1,0 +1,11 @@
+{
+  "started_at": "2026-12-09T00:14:20Z",
+  "finished_at": "2026-12-09T00:14:28Z",
+  "outcome": "mirrored",
+  "fingerprint_before": "\"53d357-65f79bd54f16d\"",
+  "fingerprint_after": "\"53fd5a-6622026b4b8c5\"",
+  "log": "[2026-12-09T00:14:22Z] Change detected: '\"53d357-65f79bd54f16d\"' \u2192 '\"53fd5a-6622026b4b8c5\"'\n[2026-12-09T00:14:25Z] Downloaded 1 file(s)\n[2026-12-09T00:14:25Z] IsDerivedFrom: https://ordsext.epa.gov/FLA/www3/national_frs.kmz\n[2026-12-09T00:14:25Z] Mock DOI: 10.5072/varve.epa-national-kml-file.1796775265\n[2026-12-09T00:14:28Z] Mirrored to source-coop: https://data.source.coop/tyler/varve-data-mirror-test/epa-national-kml-file/2026-12-09T00-14-25Z/",
+  "mirror_outcomes": {
+    "source-coop": "mirrored"
+  }
+}

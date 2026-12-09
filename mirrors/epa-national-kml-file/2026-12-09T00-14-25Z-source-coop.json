@@ -1,0 +1,17 @@
+{
+  "destination_slug": "source-coop",
+  "archived_at": "2026-12-09T00:14:25Z",
+  "remote_identifier": "https://data.source.coop/tyler/varve-data-mirror-test/epa-national-kml-file/2026-12-09T00-14-25Z/",
+  "mock_doi": "10.5072/varve.epa-national-kml-file.1796775265",
+  "source_metadata": {
+    "urls": [
+      {
+        "url": "https://ordsext.epa.gov/FLA/www3/national_frs.kmz",
+        "etag": "\"53fd5a-6622026b4b8c5\"",
+        "last_modified": "Tue, 08 Dec 2026 14:28:08 GMT",
+        "content_length": "5504346",
+        "status": 200
+      }
+    ]
+  }
+}
