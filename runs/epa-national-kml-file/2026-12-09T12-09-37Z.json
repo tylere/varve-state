@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-09T12:09:37Z",
+  "finished_at": "2026-12-09T12:09:47Z",
+  "outcome": "unchanged",
+  "fingerprint_before": "\"53fd5a-6622026b4b8c5\"",
+  "fingerprint_after": "\"53fd5a-662202035fc77\"",
+  "log": "[2026-12-09T12:09:39Z] Change detected: '\"53fd5a-6622026b4b8c5\"' \u2192 '\"53fd5a-662202035fc77\"'\n[2026-12-09T12:09:47Z] Downloaded 1 file(s)\n[2026-12-09T12:09:47Z] Content matches an archived copy \u2014 not re-archiving",
+  "mirror_outcomes": {}
+}
