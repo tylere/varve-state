@@ -7,7 +7,7 @@
 | Dataset | Enabled | Last Scanned | Last Archived | Versions |
 |---------|---------|--------------|---------------|----------|
 | [EPA National KML File](#epa-national-kml-file) | ✓ | 2026-12-09 00:14 UTC | 2026-12-09 00:14 UTC | 4 |
-| [Sentinel-2 L2A 13TDE 2024-07-31](#sentinel-2-l2a-13tde-20240731) | ✓ | 2026-12-07 18:07 UTC | 2026-10-13 18:47 UTC | 1 |
+| [Sentinel-2 L2A 13TDE 2024-07-31](#sentinel-2-l2a-13tde-20240731) | ✓ | 2026-12-09 00:14 UTC | 2026-10-13 18:47 UTC | 1 |
 
 ---
 
@@ -61,13 +61,14 @@
 
 **State**
 
-- Last scanned: 2026-12-07 18:07 UTC
+- Last scanned: 2026-12-09 00:14 UTC
 - Archived versions: 1
 
 **Recent Runs** (last 10)
 
 | Started | Outcome |
 |---------|---------|
+| 2026-12-09 00:14 UTC | unchanged |
 | 2026-12-07 18:07 UTC | unchanged |
 | 2026-12-06 18:06 UTC | unchanged |
 | 2026-12-05 12:07 UTC | unchanged |
@@ -77,7 +78,6 @@
 | 2026-11-30 18:08 UTC | unchanged |
 | 2026-11-29 18:06 UTC | unchanged |
 | 2026-11-28 18:06 UTC | unchanged |
-| 2026-11-27 12:09 UTC | unchanged |
 
 **Archived Copies**
 
