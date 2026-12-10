@@ -1,12 +1,12 @@
 # Varve Dataset Status
 
-*Last updated: 2026-12-10 00:16 UTC*
+*Last updated: 2026-12-10 12:10 UTC*
 
 ## Summary
 
 | Dataset | Enabled | Last Scanned | Last Archived | Versions |
 |---------|---------|--------------|---------------|----------|
-| [EPA National KML File](#epa-national-kml-file) | ✓ | 2026-12-10 00:16 UTC | 2026-12-09 00:14 UTC | 4 |
+| [EPA National KML File](#epa-national-kml-file) | ✓ | 2026-12-10 12:10 UTC | 2026-12-09 00:14 UTC | 4 |
 | [Sentinel-2 L2A 13TDE 2024-07-31](#sentinel-2-l2a-13tde-20240731) | ✓ | 2026-12-10 00:16 UTC | 2026-10-13 18:47 UTC | 1 |
 
 ---
@@ -21,13 +21,14 @@
 
 **State**
 
-- Last scanned: 2026-12-10 00:16 UTC
+- Last scanned: 2026-12-10 12:10 UTC
 - Archived versions: 4
 
 **Recent Runs** (last 10)
 
 | Started | Outcome |
 |---------|---------|
+| 2026-12-10 12:10 UTC | unchanged |
 | 2026-12-10 00:16 UTC | unchanged |
 | 2026-12-09 12:09 UTC | unchanged |
 | 2026-12-09 00:14 UTC | mirrored ✓ |
@@ -37,7 +38,6 @@
 | 2026-12-07 06:14 UTC | detector error ✗ |
 | 2026-12-07 00:15 UTC | detector error ✗ |
 | 2026-12-06 12:07 UTC | unchanged |
-| 2026-12-06 00:15 UTC | unchanged |
 
 **Archived Copies**
 
