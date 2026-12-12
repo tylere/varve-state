@@ -1,0 +1,9 @@
+{
+  "started_at": "2026-12-12T12:09:04Z",
+  "finished_at": "2026-12-12T12:09:06Z",
+  "outcome": "unchanged",
+  "fingerprint_before": "\"53fd5a-6622026b4b8c5\"",
+  "fingerprint_after": "\"53fd5a-662202035fc77\"",
+  "log": "[2026-12-12T12:09:06Z] Fingerprint '\"53fd5a-662202035fc77\"' previously served archived content \u2014 no action needed",
+  "mirror_outcomes": {}
+}
